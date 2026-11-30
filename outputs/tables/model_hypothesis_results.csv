@@ -1,0 +1,2 @@
+Hypothesis,Linear_MAE,Random_Forest_MAE,Mean_Error_Difference,CI_Lower_95,CI_Upper_95,P_Value,Bootstrap_Iterations,Decision,Conclusion
+H4,623.4075196116339,667.2235507720776,-43.816031160443586,-74.79209410968082,-18.009840291049002,0.9959004099590041,10000,Fail to reject H0,Hypothesis not supported

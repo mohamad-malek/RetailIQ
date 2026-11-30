@@ -1,0 +1,13 @@
+Scenario,Cohort,Window,WindowStart,WindowEndExclusive,MatchesObservableBefore,ExcludedLines,ExcludedGrossValueGBP,CustomersAffected,HindsightLines,HindsightGrossValueGBP,HindsightLinesNotObservable,ObservableLinesNotInHindsight
+Original,Training,Feature window (180 days),2010-12-14,2011-06-12,2011-06-12,0,0.0,0,0,0.0,0,0
+Original,Training,Target window (90 days),2011-06-12,2011-09-10,2011-09-10,0,0.0,0,0,0.0,0,0
+Original,Testing,Feature window (180 days),2011-03-14,2011-09-10,2011-09-10,0,0.0,0,0,0.0,0,0
+Original,Testing,Target window (90 days),2011-09-10,2011-12-09,2011-12-09,0,0.0,0,0,0.0,0,0
+A,Training,Feature window (180 days),2010-12-14,2011-06-12,2011-06-12,7,99366.0,4,7,99366.0,0,0
+A,Training,Target window (90 days),2011-06-12,2011-09-10,2011-09-10,0,0.0,0,1,1326.0,1,0
+A,Testing,Feature window (180 days),2011-03-14,2011-09-10,2011-09-10,0,0.0,0,1,1326.0,1,0
+A,Testing,Target window (90 days),2011-09-10,2011-12-09,2011-12-09,7,12186.96,4,7,12186.96,0,0
+B,Training,Feature window (180 days),2010-12-14,2011-06-12,2011-06-12,780,123880.63,311,983,129529.78,213,10
+B,Training,Target window (90 days),2011-06-12,2011-09-10,2011-09-10,282,9846.86,119,393,13273.69,111,0
+B,Testing,Feature window (180 days),2011-03-14,2011-09-10,2011-09-10,764,24300.71,310,906,28868.11,143,1
+B,Testing,Target window (90 days),2011-09-10,2011-12-09,2011-12-09,660,42601.91,232,660,42601.91,0,0

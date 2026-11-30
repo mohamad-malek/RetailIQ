@@ -1,0 +1,5 @@
+Step,Before,Removed,Remaining
+Remove exact duplicates,541909,5268,536641
+Remove missing CustomerID,536641,135037,401604
+Remove non-positive unit prices,401604,40,401564
+Remove zero quantities,401564,0,401564

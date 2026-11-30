@@ -1,0 +1,57 @@
+# RetailIQ / MIS-DA-08: files that stay on this computer.
+#
+# Kept in Git on purpose: notebooks/, data/raw/ and data/processed/, outputs/,
+# models/, dashboard/ and .streamlit/config.toml. The dashboard reads the
+# exports and models at runtime, and the notebooks need the original dataset.
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter autosaves (duplicates of the notebooks)
+.ipynb_checkpoints/
+
+# Secrets and local configuration
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Temporary and editor files
+*.tmp
+*.bak
+*.swp
+*~
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Screen and video recordings
+recordings/
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# Personal assistant settings
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+
+# Academic deliverables not needed to run or reproduce the project
+reports/
+presentation/

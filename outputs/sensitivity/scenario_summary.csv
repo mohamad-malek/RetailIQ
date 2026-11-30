@@ -1,0 +1,4 @@
+Scenario,Description,ExcludedLines,ExcludedGrossValueGBP,ExcludedShareOfGrossPct,ExcludedInvoices,CustomersAffected,RemainingLines,RemainingGrossValueGBP,CustomersWithEligiblePurchases,CustomersWithoutEligiblePurchases
+Original,Original (no exclusion),0,0.0,0.0,0,0,391153,8737227.64,4334,0
+A,"A: likely-matched lines ≥ £1,000 excluded",16,281348.56,3.220112505886325,12,10,391137,8455879.08,4333,1
+B,B: all likely-matched lines excluded,2120,356895.48,4.084768013180174,1008,722,389033,8380332.16,4324,10

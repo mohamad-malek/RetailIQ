@@ -1,0 +1,4 @@
+Hypothesis,Feature,Expected_Direction,Spearman_Rho,P_Value,Sample_Size,Adjusted_P_Value,Decision,Conclusion
+H1,Recency,less,-0.31668946468671055,3.587999518174994e-66,2783,3.587999518174994e-66,Reject H0,Hypothesis supported
+H2,Frequency,greater,0.4702432606553901,1.9450856808477664e-153,2783,3.8901713616955327e-153,Reject H0,Hypothesis supported
+H3,Monetary,greater,0.5279794848668211,6.512726343922651e-200,2783,1.9538179031767953e-199,Reject H0,Hypothesis supported

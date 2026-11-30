@@ -1,0 +1,12 @@
+Metric,Value
+Original transaction records,541909.0
+Preprocessed records,401564.0
+Excluded non-merchandise records,1905.0
+Final purchase records,391153.0
+Final return and cancellation records,8506.0
+Unique purchasing customers,4334.0
+Unique purchase invoices,18402.0
+Unique products,3660.0
+Unique countries,37.0
+Gross purchase value (GBP),8737227.64
+Absolute negative-line value (GBP),471750.71

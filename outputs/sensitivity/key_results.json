@@ -1,0 +1,29 @@
+{
+  "A": {
+    "excluded_lines": 16,
+    "excluded_value": 281348.56,
+    "customers_affected": 10,
+    "customers_dropped": 1,
+    "ari": 0.9927995917685232,
+    "same_segment_pct": 99.74613431802446,
+    "silhouette": 0.33618817582145716,
+    "davies_bouldin": 1.016421797703702,
+    "best_model_own_cohort": "Multiple Linear Regression"
+  },
+  "B": {
+    "excluded_lines": 2120,
+    "excluded_value": 356895.48,
+    "customers_affected": 722,
+    "customers_dropped": 10,
+    "ari": 0.9429985220237039,
+    "same_segment_pct": 97.82608695652173,
+    "silhouette": 0.33663395539134844,
+    "davies_bouldin": 1.01426451930561,
+    "best_model_own_cohort": "Multiple Linear Regression"
+  },
+  "Original": {
+    "silhouette": 0.3361011336945256,
+    "davies_bouldin": 1.0176782956003472,
+    "best_model": "Multiple Linear Regression"
+  }
+}

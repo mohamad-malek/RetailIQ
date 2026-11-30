@@ -1,0 +1,5 @@
+Cluster,Segment,Customers,Recency_Mean,Recency_Median,Frequency_Mean,Frequency_Median,Monetary_Mean,Monetary_Median,Total_Monetary,Retention_Priority,Marketing_Objective,Marketing_Action,Customer_Share,Monetary_Share
+3,High-Value Loyal Customers,699,12.30901287553648,9.0,13.791130185979972,10.0,8047.636080114449,3683.26,5625297.62,Very High,Customer Retention,Provide VIP benefits and personalized retention offers,16.128287955699122,64.38309552924167
+2,Established Repeat Customers,1159,66.99482312338223,53.0,4.173425366695427,4.0,1806.680726488352,1358.74,2093942.962,High,Customer Growth,Promote loyalty programs and cross-selling,26.742039686202123,23.96575947838103
+1,Inactive Low-Value Customers,1598,187.53817271589486,182.0,1.3360450563204005,1.0,353.4364524405507,299.68,564791.451,Low,Customer Reactivation,Test low-cost customer reactivation campaigns,36.871250576834335,6.464195212453847
+0,Recent Low-Value Customers,878,20.623006833712985,19.0,2.0387243735763096,2.0,516.1681207289294,439.54499999999996,453195.61,Medium,Customer Development,Encourage repeat purchases and product discovery,20.25842178126442,5.1869497799234585

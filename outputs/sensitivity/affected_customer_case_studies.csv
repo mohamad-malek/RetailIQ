@@ -1,0 +1,11 @@
+CustomerID,LikelyMatchedLines,LikelyMatchedValueGBP,LargeLikelyMatchedLines,LargeLikelyMatchedValueGBP,Original_Recency,Original_Frequency,Original_MonetaryGBP,Original_Segment,A_Recency,A_Frequency,A_MonetaryGBP,A_Segment,B_Recency,B_Frequency,B_MonetaryGBP,B_Segment
+16446,1,168469.6,1,168469.6,1,2,168472.5,High-Value Loyal Customers,206.0,1,2.9,Inactive Low-Value Customers,206.0,1,2.9,Inactive Low-Value Customers
+12346,1,77183.6,1,77183.6,326,1,77183.6,Established Repeat Customers,,0,0.0,No eligible purchases,,0,0.0,No eligible purchases
+15749,4,19683.4,4,19683.4,236,3,44534.3,Established Repeat Customers,236.0,2,24850.9,Established Repeat Customers,236.0,2,24850.9,Established Repeat Customers
+16029,7,6740.88,4,5652.0,39,62,72708.09,High-Value Loyal Customers,39.0,62,67056.09,High-Value Loyal Customers,39.0,62,65967.21,High-Value Loyal Customers
+17450,2,4783.26,1,3825.3599999999997,9,46,194390.79,High-Value Loyal Customers,9.0,46,190565.43,High-Value Loyal Customers,9.0,45,189607.53,High-Value Loyal Customers
+14031,6,2586.0,1,1416.0,8,19,17286.86,High-Value Loyal Customers,8.0,18,15870.86,High-Value Loyal Customers,8.0,17,14700.86,High-Value Loyal Customers
+15769,15,4071.0,1,1326.0,8,26,56252.72,High-Value Loyal Customers,8.0,26,54926.72,High-Value Loyal Customers,8.0,26,52181.72,High-Value Loyal Customers
+14607,19,3492.7200000000003,1,1293.6,16,12,15021.5,High-Value Loyal Customers,16.0,12,13727.9,High-Value Loyal Customers,16.0,11,11528.78,High-Value Loyal Customers
+16013,2,1491.0,1,1275.0,4,47,37130.6,High-Value Loyal Customers,4.0,47,35855.6,High-Value Loyal Customers,4.0,46,35639.6,High-Value Loyal Customers
+14156,6,2548.8,1,1224.0,10,54,116560.08,High-Value Loyal Customers,10.0,54,115336.08,High-Value Loyal Customers,10.0,54,114011.28,High-Value Loyal Customers

@@ -1,0 +1,65 @@
+
+[theme]
+base = "dark"
+font = "sans serif"
+metricValueFontWeight = 700
+metricValueFontSize = "1.6rem"
+headingFontSizes = ["2.25rem", "1.6rem", "1.2rem"]
+headingFontWeights = [700, 650, 600]
+paddingTop = "1.25rem"
+paddingBottom = "3rem"
+showSidebarBorder = true
+
+[theme.dark]
+primaryColor = "#818CF8"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#162135"
+textColor = "#F1F5F9"
+borderColor = "#29384F"
+baseRadius = "0.75rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+chartCategoricalColors = [
+    "#818CF8",
+    "#34D399",
+    "#FBBF24",
+    "#FB7185",
+    "#38BDF8"
+]
+
+[theme.dark.sidebar]
+backgroundColor = "#111C30"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#E2E8F0"
+
+[theme.light]
+primaryColor = "#4F46E5"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#CBD5E1"
+baseRadius = "0.75rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+chartCategoricalColors = [
+    "#4F46E5",
+    "#059669",
+    "#D97706",
+    "#E11D48",
+    "#0284C7"
+]
+
+[theme.light.sidebar]
+backgroundColor = "#EEF2FF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1E293B"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+# No fixed bind address here: Streamlit Community Cloud reads this file, and an
+# address such as 127.0.0.1 could stop its proxy from reaching the app.
+# For a local run that only this computer can open, start the app with
+# --server.address 127.0.0.1 (see README).

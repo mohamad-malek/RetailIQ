@@ -1,0 +1,10 @@
+Scenario,Cohort,CustomerID,Original_Recency,Original_Frequency,Original_Monetary,Original_FuturePurchaseValue,Adjusted_Recency,Adjusted_Frequency,Adjusted_Monetary,Adjusted_FuturePurchaseValue,Status
+A,Training,12346,145.0,1.0,77183.6,0.0,,,,,Leaves cohort
+A,Training,14156,6.0,18.0,44378.15,53538.44,6.0,18.0,43154.15,53538.44,Values changed
+A,Training,15749,55.0,3.0,44534.3,0.0,55.0,2.0,24850.9,0.0,Values changed
+A,Training,16013,4.0,21.0,11739.32,10608.02,4.0,21.0,10464.32,10608.02,Values changed
+B,Training,12346,145.0,1.0,77183.6,0.0,,,,,Leaves cohort
+A,Testing,14031,36.0,7.0,5100.44,7659.83,36.0,7.0,5100.44,6243.83,Values changed
+A,Testing,14607,171.0,1.0,495.0,14526.5,171.0,1.0,495.0,13232.9,Values changed
+A,Testing,16029,3.0,36.0,26535.12,26720.7,3.0,36.0,26535.12,21068.7,Values changed
+A,Testing,17450,5.0,17.0,63552.8,108089.25,5.0,17.0,63552.8,104263.89,Values changed

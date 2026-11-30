@@ -1,0 +1,34 @@
+Scenario,Evaluation,Models,Features,Target,Model,Customers,MAE,RMSE,R2,Combination
+Original,"Own eligible test cohort, own target",Fitted on scenario training cohort,Scenario features,Scenario target,Median Baseline,2783,902.7522853036293,4490.1182911831265,-0.042125154509932816,
+Original,"Own eligible test cohort, own target",Fitted on scenario training cohort,Scenario features,Scenario target,Multiple Linear Regression,2783,623.4075196116339,2809.265247268002,0.5920660908692157,
+Original,"Own eligible test cohort, own target",Fitted on scenario training cohort,Scenario features,Scenario target,Random Forest,2783,667.2235507720776,3229.2939659812073,0.46096188367872326,
+A,"Own eligible test cohort, own target",Fitted on scenario training cohort,Scenario features,Scenario target,Median Baseline,2783,898.3732123607617,4444.34924688357,-0.04260054713825623,
+A,"Own eligible test cohort, own target",Fitted on scenario training cohort,Scenario features,Scenario target,Multiple Linear Regression,2783,615.8036158521497,2577.1715104662067,0.6494191149014172,
+A,"Own eligible test cohort, own target",Fitted on scenario training cohort,Scenario features,Scenario target,Random Forest,2783,662.1341141537936,3115.6006513133234,0.4876282677517908,
+B,"Own eligible test cohort, own target",Fitted on scenario training cohort,Scenario features,Scenario target,Median Baseline,2779,892.4096941345808,4422.503382493135,-0.04244691784839172,
+B,"Own eligible test cohort, own target",Fitted on scenario training cohort,Scenario features,Scenario target,Multiple Linear Regression,2779,612.2689423405442,2556.603124539825,0.6516272050462153,
+B,"Own eligible test cohort, own target",Fitted on scenario training cohort,Scenario features,Scenario target,Random Forest,2779,659.9391901164973,3120.0159975434226,0.4811626365060572,
+A,Common test customers (original ∩ scenario cohort),Original (saved),Original,Original,Median Baseline,2783,902.7522853036293,4490.1182911831265,-0.042125154509932816,O-O-orig
+A,Common test customers (original ∩ scenario cohort),Original (saved),Original,Original,Multiple Linear Regression,2783,623.4075196116339,2809.265247268002,0.5920660908692157,O-O-orig
+A,Common test customers (original ∩ scenario cohort),Original (saved),Original,Original,Random Forest,2783,667.2235507720776,3229.2939659812073,0.46096188367872326,O-O-orig
+A,Common test customers (original ∩ scenario cohort),Original (saved),Original,Adjusted,Median Baseline,2783,898.3732123607617,4444.34924688357,-0.04260054713825623,O-O-adj
+A,Common test customers (original ∩ scenario cohort),Original (saved),Original,Adjusted,Multiple Linear Regression,2783,619.0284466687665,2763.0379516824237,0.5970276109906748,O-O-adj
+A,Common test customers (original ∩ scenario cohort),Original (saved),Original,Adjusted,Random Forest,2783,662.8444778292102,3188.361236491138,0.4634173444615186,O-O-adj
+A,Common test customers (original ∩ scenario cohort),Original (saved),Adjusted,Adjusted,Median Baseline,2783,898.3732123607617,4444.34924688357,-0.04260054713825623,O-A-adj
+A,Common test customers (original ∩ scenario cohort),Original (saved),Adjusted,Adjusted,Multiple Linear Regression,2783,619.0284466687665,2763.0379516824237,0.5970276109906748,O-A-adj
+A,Common test customers (original ∩ scenario cohort),Original (saved),Adjusted,Adjusted,Random Forest,2783,662.8444778292102,3188.361236491138,0.4634173444615186,O-A-adj
+A,Common test customers (original ∩ scenario cohort),Experimental,Adjusted,Adjusted,Median Baseline,2783,898.3732123607617,4444.34924688357,-0.04260054713825623,E-A-adj
+A,Common test customers (original ∩ scenario cohort),Experimental,Adjusted,Adjusted,Multiple Linear Regression,2783,615.8036158521497,2577.1715104662067,0.6494191149014172,E-A-adj
+A,Common test customers (original ∩ scenario cohort),Experimental,Adjusted,Adjusted,Random Forest,2783,662.1341141537936,3115.600651313323,0.4876282677517909,E-A-adj
+B,Common test customers (original ∩ scenario cohort),Original (saved),Original,Original,Median Baseline,2779,903.9618100035984,4493.346095132317,-0.04217965417520064,O-O-orig
+B,Common test customers (original ∩ scenario cohort),Original (saved),Original,Original,Multiple Linear Regression,2779,624.1495357979026,2811.281252590658,0.592045769182207,O-O-orig
+B,Common test customers (original ∩ scenario cohort),Original (saved),Original,Original,Random Forest,2779,668.0074000333877,3231.6125822950466,0.46093463490359476,O-O-orig
+B,Common test customers (original ∩ scenario cohort),Original (saved),Original,Adjusted,Median Baseline,2779,892.4096941345808,4422.503382493135,-0.04244691784839172,O-O-adj
+B,Common test customers (original ∩ scenario cohort),Original (saved),Original,Adjusted,Multiple Linear Regression,2779,616.1353948377721,2745.2837197762624,0.5983090277651018,O-O-adj
+B,Common test customers (original ∩ scenario cohort),Original (saved),Original,Adjusted,Random Forest,2779,659.6953262867573,3172.2206978663075,0.46365480895113753,O-O-adj
+B,Common test customers (original ∩ scenario cohort),Original (saved),Adjusted,Adjusted,Median Baseline,2779,892.4096941345808,4422.503382493135,-0.04244691784839172,O-A-adj
+B,Common test customers (original ∩ scenario cohort),Original (saved),Adjusted,Adjusted,Multiple Linear Regression,2779,615.2966876052272,2744.2950299909994,0.5985983066061804,O-A-adj
+B,Common test customers (original ∩ scenario cohort),Original (saved),Adjusted,Adjusted,Random Forest,2779,659.1610509855315,3166.985655166561,0.46542358447378074,O-A-adj
+B,Common test customers (original ∩ scenario cohort),Experimental,Adjusted,Adjusted,Median Baseline,2779,892.4096941345808,4422.503382493135,-0.04244691784839172,E-A-adj
+B,Common test customers (original ∩ scenario cohort),Experimental,Adjusted,Adjusted,Multiple Linear Regression,2779,612.2689423405442,2556.603124539825,0.6516272050462153,E-A-adj
+B,Common test customers (original ∩ scenario cohort),Experimental,Adjusted,Adjusted,Random Forest,2779,659.9391901164973,3120.0159975434226,0.4811626365060572,E-A-adj

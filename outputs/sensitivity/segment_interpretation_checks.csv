@@ -1,0 +1,4 @@
+Scenario,HighValueLowestRecency,HighValueHighestFrequency,HighValueHighestMonetary,InactiveHighestRecency,EstablishedMoreInvoicesThanRecent,RecentMoreRecentThanEstablished,HighValueLargestValueShare
+Original,True,True,True,True,True,True,True
+A,True,True,True,True,True,True,True
+B,True,True,True,True,True,True,True

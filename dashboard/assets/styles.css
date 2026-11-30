@@ -1,0 +1,44 @@
+
+/*
+ * RetailIQ — global styles.
+ *
+ * Colours, fonts, radii, heading sizes and vertical padding are configured
+ * natively in .streamlit/config.toml. Keep this file for layout rules that
+ * Streamlit has no option for. Avoid colour rules here: they would not follow
+ * the light/dark theme switch.
+ */
+
+/*
+ * Secondary text. Streamlit draws captions at 60% of the text colour, which
+ * is faint on the light background. 80% of the inherited text colour keeps
+ * them visibly secondary but readable, in both themes, without naming a
+ * colour (currentColor inside "color" refers to the inherited colour).
+ */
+
+div[data-testid="stCaptionContainer"] {
+    color: color-mix(in srgb, currentColor 80%, transparent);
+}
+
+/* Use the full desktop width with moderate side margins. */
+
+section[data-testid="stMain"] .block-container {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+}
+
+/* Keep very wide screens readable. */
+
+@media (min-width: 1900px) {
+    section[data-testid="stMain"] .block-container {
+        max-width: 1840px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    section[data-testid="stMain"] .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}

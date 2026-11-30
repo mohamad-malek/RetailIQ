@@ -1,0 +1,10 @@
+Quality Issue,Count,Percentage
+Total records,541909,100.0
+Missing CustomerID,135080,24.93
+Missing Description,1454,0.27
+Duplicate records,5268,0.97
+Cancelled invoice lines,9288,1.71
+Negative quantity,10624,1.96
+Zero quantity,0,0.0
+Negative unit price,2,0.0
+Zero unit price,2515,0.46
